@@ -1,0 +1,79 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #bda693;
+    text-align: center;
+}
+
+.toolbar {
+    display: grid;
+    grid-template-columns: repeat(6, 60px);
+    gap: 8px;
+    justify-content: center;
+    padding: 15px;
+    background: #b68456;
+}
+
+.tool {
+    width: 60px;
+    height: 60px;
+    font-size: 22px;
+    background: #f3c198;
+    color: white;
+    border: 2px solid #633e1c;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.tool:hover {
+    background: #e0cebc;
+}
+
+.tool.active {
+    border: 2px solid yellow;
+}
+
+input[type="color"],
+input[type="range"] {
+    grid-column: span 3;
+    height: 40px;
+}
+
+.toolbar button,
+.toolbar input {
+    padding: 5px;
+}
+
+canvas {
+    background: white;
+    border: 2px solid black;
+    margin: 15px auto;
+    display: block;
+    cursor: crosshair;
+}
+
+#gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    margin: 20px;
+}
+
+.art-item {
+    background: white;
+    padding: 10px;
+    border: 5px solid black;
+}
+
+.art-item img {
+    display: block;
+    border: 10px solid white;
+    max-width: 200px;
+}
+
+.art-item input {
+    margin-top: 5px;
+    width: 90%;
+    padding: 3px;
+}
